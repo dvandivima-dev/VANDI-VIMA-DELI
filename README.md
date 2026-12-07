@@ -1,0 +1,2 @@
+# VANDI-VIMA-DELI
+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
